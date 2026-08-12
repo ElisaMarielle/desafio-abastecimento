@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abastecimento desafio</title>
+
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        input {
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+        }
+        input:focus {
+            border-color: #007bff;
+        }
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0056b3;
+        }
+        table {
+            width: 100%;
+            margin-top: 25px;
+            border-collapse: collapse;
+            background: white;
+            font-family: sans-serif;
+        }
+        th {
+            background: #007bff;
+            color: white;
+            padding: 12px;
+        }
+        td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        tr:hover {
+            background: #f1f1f1;
+        }
+        .grid{
+            display: flex;
+            gap: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="grid">
+        <input type="text" id="data" placeholder="Data de abastecimento">
+        <input type="text" id="combustivel" placeholder="Tipo de combustível">
+        <input type="text" id="litros" placeholder="Litros">
+        <input type="text" id="valor" placeholder="Valor pago">
+        <input type="text" id="quilometragem" placeholder="Quilometragem">
+        <button onclick="cadastrar()">Cadastrar</button>
+        <button onclick="limpar()">Limpar tudo</button>
+        <button onclick="listar()">Listar</button>
+    </div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th>Data</th>
+                <th>Combustível</th>
+                <th>Litros</th>
+                <th>Valor</th>
+                <th>Quilometragem</th>
+                <th>Preço médio por litro</th>
+                <th>Consumo médio do veículo</th>
+                <th>Ação</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</body>
+<script src="script.js"></script>
+</html>
